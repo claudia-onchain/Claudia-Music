@@ -1,0 +1,13 @@
+{
+  "name": "claudia-music-group",
+  "private": true,
+  "description": "Repo root for Replit. The app lives in artifacts/cmg; these scripts delegate to it.",
+  "scripts": {
+    "dev": "cd artifacts/cmg && npm install && npm run dev",
+    "build": "cd artifacts/cmg && npm ci && npm run build",
+    "start": "cd artifacts/cmg && npm start"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

@@ -1,0 +1,19 @@
+.md { color: var(--text); font-size: 15.5px; line-height: 1.7; overflow-wrap: anywhere; }
+.md > :first-child { margin-top: 0; }
+.md > :last-child { margin-bottom: 0; }
+.md p { margin: 0 0 14px; }
+.md h2, .md h3, .md h4, .md h5 { letter-spacing: -.015em; line-height: 1.25; margin: 26px 0 10px; }
+.md h2 { font-size: 22px; }
+.md h3 { font-size: 18px; }
+.md h4, .md h5 { font-size: 16px; }
+.md ul, .md ol { margin: 0 0 16px; padding-left: 22px; }
+.md li { margin: 4px 0; }
+.md li::marker { color: var(--primary); }
+.md strong { font-weight: 650; }
+.md code { font: 500 .88em var(--font-mono); background: var(--surface-3); padding: 1px 6px; border-radius: 6px; }
+.md pre { background: var(--surface-3); border-radius: 12px; padding: 14px 16px; overflow-x: auto; margin: 0 0 16px; }
+.md pre code { background: none; padding: 0; }
+.md blockquote { margin: 0 0 16px; padding: 10px 16px; border-left: 3px solid var(--lime); background: var(--surface-2); border-radius: 0 12px 12px 0; color: var(--text-2); }
+.md hr { border: 0; height: 1px; background: var(--border); margin: 22px 0; }
+.md--compact { font-size: 14.5px; line-height: 1.6; }
+.md--compact h2, .md--compact h3 { font-size: 16px; margin: 18px 0 8px; }

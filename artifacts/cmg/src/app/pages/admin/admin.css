@@ -1,0 +1,51 @@
+/* ---------- Admin ---------- */
+.adm-dim { opacity: .6; transition: opacity .2s; }
+.adm-spin { animation: ui-spin .8s linear infinite; }
+.adm-list { list-style: none; margin: 0; padding: 6px 0; }
+.adm-list > li { border-bottom: 1px solid var(--border); }
+.adm-list > li:last-child { border-bottom: 0; }
+.adm-row { width: 100%; display: flex; align-items: center; gap: 16px; padding: 14px 20px; border: 0; background: none; text-align: left; color: inherit; transition: background .15s; }
+button.adm-row:hover { background: var(--surface-2); }
+.adm-row--static { cursor: default; }
+.adm-row__main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.adm-row__main b { font-size: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.adm-row__main span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.adm-row__badges { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+.adm-row__when { width: 82px; text-align: right; }
+.adm-row__chev { width: 18px; height: 18px; color: var(--text-3); flex: 0 0 auto; }
+@media (max-width: 760px) {
+  .adm-row { flex-wrap: wrap; }
+  .adm-row__main { flex-basis: calc(100% - 80px); }
+  .adm-row__badges { justify-content: flex-start; }
+  .adm-row__when { width: auto; }
+  .adm-row__chev { display: none; }
+}
+.adm-cover { display: grid; place-items: center; overflow: hidden; background: var(--surface-3); color: var(--text-3); flex: 0 0 auto; }
+.adm-cover img { width: 100%; height: 100%; object-fit: cover; }
+.adm-cover svg { width: 40%; height: 40%; }
+.adm-order-icon { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: var(--accent-soft); color: var(--accent); flex: 0 0 auto; }
+.adm-order-icon svg { width: 20px; height: 20px; }
+
+.adm-head { display: flex; gap: 18px; align-items: flex-start; }
+@media (max-width: 560px) { .adm-head { flex-direction: column; } }
+.adm-verdict { display: flex; gap: 14px; padding: 16px; border-radius: 16px; background: var(--surface-2); border: 1px solid var(--border); }
+.adm-verdict > svg { width: 24px; height: 24px; color: var(--primary); flex: 0 0 auto; margin-top: 2px; }
+.adm-findings h4 { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; font-size: 14.5px; }
+.adm-findings ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.adm-findings li { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 1.5; }
+.adm-findings li .ui-badge { flex: 0 0 auto; text-transform: capitalize; margin-top: 1px; }
+.adm-track { padding: 18px !important; display: flex; flex-direction: column; gap: 12px; }
+.adm-disclosure { display: flex; flex-direction: column; gap: 10px; padding: 14px; border-radius: 14px; background: var(--surface-2); }
+.adm-disclosure > div { display: flex; gap: 6px; flex-wrap: wrap; }
+.adm-disclosure dl { margin: 0; display: grid; grid-template-columns: 110px 1fr; gap: 6px 12px; font-size: 13.5px; }
+.adm-disclosure dt { color: var(--text-3); }
+.adm-disclosure dd { margin: 0; display: flex; flex-wrap: wrap; gap: 6px; overflow-wrap: anywhere; }
+.adm-lyrics summary { cursor: pointer; font-weight: 600; font-size: 13.5px; }
+.adm-lyrics pre { white-space: pre-wrap; font: 13px/1.6 var(--font-sans); background: var(--surface-2); padding: 12px; border-radius: 12px; max-height: 260px; overflow: auto; }
+.adm-stores { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px; }
+.adm-store { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 12px; border-radius: 12px; background: var(--surface-2); }
+.adm-store .ui-check { font-size: 14px; }
+.adm-deliv-form { display: grid; grid-template-columns: 240px 1fr; gap: 14px; }
+@media (max-width: 640px) { .adm-deliv-form { grid-template-columns: 1fr; } }
+.adm-decide { display: flex; justify-content: flex-end; gap: 10px; flex-wrap: wrap; padding-top: 14px; border-top: 1px solid var(--border); }
+.adm-note { display: flex; flex-direction: column; gap: 12px; overflow: hidden; }

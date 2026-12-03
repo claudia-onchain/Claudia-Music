@@ -1,0 +1,8 @@
+.cmg-logo { display: inline-flex; align-items: center; gap: 10px; color: var(--text); }
+.cmg-logo .cmg-mark { flex: 0 0 auto; transition: transform .35s var(--ease); }
+.cmg-logo:hover .cmg-mark { transform: rotate(-12deg) scale(1.04); }
+.cmg-logo__word { display: grid; line-height: 1; gap: 3px; }
+.cmg-logo__word b { font: 700 14px var(--font-mono); letter-spacing: .16em; }
+.cmg-logo__word small { font: 500 9.5px var(--font-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--text-3); white-space: nowrap; }
+.cmg-logo--inverse { color: #f1eff7; }
+.cmg-logo--inverse .cmg-logo__word small { color: rgba(241, 239, 247, .55); }
